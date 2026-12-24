@@ -1,0 +1,1 @@
+{"description":"Obsidian Wake feedback screenshot upload: Cloudflare Worker + KV","devDependencies":{"wrangler":"^4.0.0"},"name":"obsidian-wake-feedback-server","private":true,"scripts":{"deploy":"npx wrangler deploy","dev":"npx wrangler dev","test":"node --test"},"type":"module","version":"0.1.0"}

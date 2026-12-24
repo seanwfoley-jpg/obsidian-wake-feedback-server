@@ -1,0 +1,14 @@
+# Obsidian Wake feedback screenshot upload — Cloudflare Worker + KV.
+# Deploy:  npx wrangler deploy   (see README.md)
+name = "obsidian-wake-feedback"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# KV namespace for uploaded screenshots (30-day TTL set per object in code).
+# No id: Wrangler / Cloudflare Builds auto-provisions the namespace on first
+# deploy. If provisioning is unavailable in the dashboard flow, create a KV
+# namespace named e.g. "obsidian-wake-feedback-images" and add its id here:
+#   id = "<namespace-id>"
+[[kv_namespaces]]
+binding = "FEEDBACK_IMAGES"
